@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="vox-director logo">
+  <!-- ~10% transparent safe margin around the editorial frame -->
+  <rect x="26" y="26" width="204" height="204" rx="34" fill="#16181B" stroke="#E5E7EB" stroke-width="6"/>
+  <!-- Subtle editorial grid lines -->
+  <g stroke="#2B3036" stroke-width="2">
+    <line x1="29" y1="86" x2="227" y2="86"/>
+    <line x1="29" y1="146" x2="227" y2="146"/>
+    <line x1="88" y1="29" x2="88" y2="227"/>
+    <line x1="168" y1="29" x2="168" y2="227"/>
+  </g>
+  <!-- Signature yellow highlighter bar -->
+  <path d="M52 163 L172 157 L169 196 L49 201 Z" fill="#F6D32D"/>
+  <!-- Short dark editorial caption strokes inside the highlight -->
+  <rect x="64" y="172" width="44" height="10" rx="3" fill="#16181B"/>
+  <rect x="116" y="171" width="34" height="10" rx="3" fill="#16181B"/>
+  <!-- Director viewfinder corners -->
+  <g fill="none" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 84 V62 H84"/>
+    <path d="M172 62 H194 V84"/>
+  </g>
+  <!-- Clean play triangle in frame -->
+  <path d="M98 76 L142 102 L98 128 Z" fill="#F8FAFC"/>
+  <!-- Rising vermilion trajectory arrow evoking visual explanation -->
+  <path d="M144 134 C166 126, 178 110, 189 86" fill="none" stroke="#E53935" stroke-width="11" stroke-linecap="round"/>
+  <path d="M170 92 L191 81 L195 104" fill="none" stroke="#E53935" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

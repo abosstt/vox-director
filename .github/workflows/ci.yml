@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg and Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python -m pip install --upgrade pip pillow
+
+      - name: Check bash installer syntax and smoke test
+        run: |
+          bash -n install.sh
+          ./install.sh --dest "${RUNNER_TEMP}/vox-director-test"
+          test -f "${RUNNER_TEMP}/vox-director-test/SKILL.md"
+          if ./install.sh --dest "${RUNNER_TEMP}/vox-director-test" 2>/dev/null; then
+            echo "Expected overwrite refusal without --force"
+            exit 1
+          fi
+
+      - name: Run unit and end-to-end tests
+        run: python -m unittest discover -s tests -v

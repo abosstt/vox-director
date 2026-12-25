@@ -1,0 +1,18 @@
+{
+  "name": "vox-director",
+  "displayName": "Vox 原创解说导演",
+  "version": "1.0.0",
+  "description": "Direct, produce, and surgically expand original Vox-style Chinese explainer animations with frame-accurate review and insertion verification scripts.",
+  "author": {
+    "name": "abosstt",
+    "url": "https://github.com/abosstt"
+  },
+  "homepage": "https://github.com/abosstt/vox-director",
+  "repository": "https://github.com/abosstt/vox-director",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用 vox-director 做一支原创中文解说短片，解释为什么地图上的格陵兰岛看起来和非洲差不多大",
+    "帮我把这条已有解说视频里缺少的关键概念用新镜头补讲清楚，保留原片其余画面和旁白",
+    "按 Vox 独立导演质感先做一版分镜与核心视觉变化方案，不要堆大段标题字"
+  ]
+}

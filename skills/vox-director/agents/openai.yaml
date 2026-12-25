@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vox 原创解说导演"
+  short_description: "用画面讲清陌生概念，制作原创中文解说动画，也能保留原片增补镜头与旁白"
+  default_prompt: "用 $vox-director 做一支原创中文解说短片，解释为什么有些地图上的格陵兰岛看起来和非洲差不多大。"
